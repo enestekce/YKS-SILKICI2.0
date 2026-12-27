@@ -1,5 +1,5 @@
-/* v57: mesaj tepkileri ve mesaj bilgisini eski önbellekten bağımsız yükler. */
-const CACHE='yks-silkici-v57';
+/* v58: mobil uyumlu tepki rozetlerini eski önbellekten bağımsız yükler. */
+const CACHE='yks-silkici-v58';
 const CORE=['./','./index.html','./style.css','./app.js','./notes.js','./pomodoro.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
