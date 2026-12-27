@@ -1,5 +1,5 @@
-/* v35: McQueen ana sayfasını eski önbellekten bağımsız yükler. */
-const CACHE='yks-silkici-v54';
+/* v55: canlı sayaç eşitlemesini eski önbellekten bağımsız yükler. */
+const CACHE='yks-silkici-v55';
 const CORE=['./','./index.html','./style.css','./app.js','./notes.js','./pomodoro.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
