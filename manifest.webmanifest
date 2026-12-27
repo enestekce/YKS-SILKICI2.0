@@ -3,8 +3,8 @@
   "short_name": "YKS Silkici",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#090d1d",
-  "theme_color": "#090d1d",
+  "background_color": "#0e060a",
+  "theme_color": "#0e060a",
   "description": "YKS çalışma planı, pomodoro, deneme ve topluluk uygulaması.",
   "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
